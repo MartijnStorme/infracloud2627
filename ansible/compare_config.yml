@@ -1,0 +1,36 @@
+---
+- name: Compare current configuration with baseline
+  hosts: routers
+  connection: network_cli
+  gather_facts: no
+
+  vars:
+    intended_config_path: "baselines/{{ inventory_hostname }}-baseline.conf"
+
+  tasks:
+    - name: Get running-config
+      cisco.ios.ios_command:
+        commands:
+          - "show running-config"
+      register: running
+
+    - name: Load baseline config
+      ansible.builtin.set_fact:
+        intended_raw: "{{ lookup('file', intended_config_path) }}"
+
+    - name: Compare configurations
+      ansible.utils.fact_diff:
+        before: "{{ intended_raw }}"
+        after: "{{ running.stdout[0] }}"
+        plugin:
+          name: ansible.utils.native
+          vars:
+            skip_lines:
+              - '^Building configuration.*'
+              - '^!!.*'
+      register: diff_result
+      delegate_to: localhost
+
+    - name: Show diff
+      ansible.builtin.debug:
+        var: diff_result.diff_text

@@ -1,0 +1,21 @@
+Device Information
+------------------
+Hostname: cat8000v
+Model: C8000V
+Serial Number: 9F1W7N2AY9P
+
+Software Information
+--------------------
+IOS Version: 17.12.2
+
+Interfaces
+----------
+[{'interface': 'GigabitEthernet1', 'ip_address': '10.10.20.48', 'status': 'up', 'proto': 'up'}, {'interface': 'GigabitEthernet2', 'ip_address': 'unassigned', 'status': 'administratively down', 'proto': 'down'}, {'interface': 'GigabitEthernet3', 'ip_address': 'unassigned', 'status': 'administratively down', 'proto': 'down'}, {'interface': 'Loopback0', 'ip_address': '10.0.0.1', 'status': 'up', 'proto': 'up'}, {'interface': 'Loopback10', 'ip_address': 'unassigned', 'status': 'up', 'proto': 'up'}, {'interface': 'Loopback109', 'ip_address': '10.255.255.9', 'status': 'up', 'proto': 'up'}, {'interface': 'VirtualPortGroup0', 'ip_address': '192.168.1.1', 'status': 'up', 'proto': 'up'}]
+
+Connected Devices (CDP Neighbors)
+---------------------------------
+% CDP is not enabled
+
+Routing Table
+-------------
+[{'vrf': '', 'protocol': 'S', 'type': '', 'network': '0.0.0.0', 'prefix_length': '0', 'distance': '1', 'metric': '0', 'nexthop_ip': '10.10.20.254', 'nexthop_vrf': '', 'nexthop_if': 'GigabitEthernet1', 'uptime': '', 'flag': '*'}, {'vrf': '', 'protocol': 'C', 'type': '', 'network': '10.0.0.0', 'prefix_length': '24', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'Loopback0', 'uptime': '', 'flag': ''}, {'vrf': '', 'protocol': 'L', 'type': '', 'network': '10.0.0.1', 'prefix_length': '32', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'Loopback0', 'uptime': '', 'flag': ''}, {'vrf': '', 'protocol': 'C', 'type': '', 'network': '10.10.20.0', 'prefix_length': '24', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'GigabitEthernet1', 'uptime': '', 'flag': ''}, {'vrf': '', 'protocol': 'L', 'type': '', 'network': '10.10.20.48', 'prefix_length': '32', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'GigabitEthernet1', 'uptime': '', 'flag': ''}, {'vrf': '', 'protocol': 'C', 'type': '', 'network': '10.255.255.0', 'prefix_length': '24', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'Loopback109', 'uptime': '', 'flag': ''}, {'vrf': '', 'protocol': 'L', 'type': '', 'network': '10.255.255.9', 'prefix_length': '32', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'Loopback109', 'uptime': '', 'flag': ''}, {'vrf': '', 'protocol': 'C', 'type': '', 'network': '192.168.1.0', 'prefix_length': '24', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'VirtualPortGroup0', 'uptime': '', 'flag': ''}, {'vrf': '', 'protocol': 'L', 'type': '', 'network': '192.168.1.1', 'prefix_length': '32', 'distance': '', 'metric': '', 'nexthop_ip': '', 'nexthop_vrf': '', 'nexthop_if': 'VirtualPortGroup0', 'uptime': '', 'flag': ''}]

@@ -1,0 +1,8 @@
+---
+- name: Test Ansible op Ubuntu VM
+  hosts: lokaal
+  gather_facts: false
+  tasks:
+    - name: Toon testbericht
+      ansible.builtin.debug:
+        msg: "Ansible werkt vanuit ~/netwerk-lab!"

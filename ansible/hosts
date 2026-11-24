@@ -1,0 +1,13 @@
+[routers]
+cat8000v ansible_host=10.10.20.48
+
+[routers:vars]
+ansible_python_interpreter=/home/martijn/netwerk-lab/venv/bin/python3
+ansible_connection_python_interpreter=/home/martijn/netwerk-lab/venv/bin/python3
+ansible_user=developer
+ansible_password=C1sco12345
+ansible_connection=ansible.netcommon.network_cli
+ansible_network_os=cisco.ios.ios
+ansible_become=true
+ansible_become_method=enable
+ansible_become_password=C1sco12345
