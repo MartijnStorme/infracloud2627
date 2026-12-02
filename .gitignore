@@ -1,4 +1,7 @@
-venv/
+**/venv/
+**/*_env/
 __pycache__/
-*.retry
-backups/
+*.pyc
+*.db
+*.sqlite3
+cookies.txt
